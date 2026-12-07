@@ -5,7 +5,7 @@ public class Task2 {
 
     public static void main(String[] args) {
 
-        try (PaymentReader reader = new PaymentReader(new FileReader("payments.csv")); AuditWriter audit = new AuditWriter()) {
+        try (PaymentReader reader = new PaymentReader(new FileReader("Set1/src/payments.csv")); AuditWriter audit = new AuditWriter()) {
 
             String line;
 

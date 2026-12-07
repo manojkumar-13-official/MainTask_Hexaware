@@ -11,9 +11,7 @@ public class Task1 {
             double amount = Double.parseDouble(value);
 
             if (amount < 0) {
-                throw new InvalidAmountException(
-                        "Amount cannot be negative"
-                );
+                throw new InvalidAmountException("Amount cannot be negative");
             }
 
             return amount;
@@ -28,7 +26,7 @@ public class Task1 {
 
     public static void main(String[] args) {
 
-        try (BufferedReader br = new BufferedReader(new FileReader("payments.csv"))) {
+        try (BufferedReader br = new BufferedReader(new FileReader("Set1/src/payments.csv"))) {
 
             String line;
             br.readLine();
