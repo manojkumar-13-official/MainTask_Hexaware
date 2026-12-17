@@ -1,4 +1,4 @@
-package org.example.entity;
+package Task17_JavaThreads.LearnerService.src.main.java.org.example.entity;
 
 public class LearnerProgress {
     private final int learnerId;

@@ -1,4 +1,4 @@
-package org.example.Util;
+package Task17_JavaThreads.LearnerService.src.main.java.org.example.Util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

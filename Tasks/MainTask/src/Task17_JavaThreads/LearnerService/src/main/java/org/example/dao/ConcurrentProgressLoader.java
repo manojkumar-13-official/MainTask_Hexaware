@@ -1,12 +1,12 @@
-package org.example.dao;
+package Task17_JavaThreads.LearnerService.src.main.java.org.example.dao;
 
-import org.example.entity.LearnerProgress;
+
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.entity.LearnerProgress;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.concurrent.*;
-
 public class ConcurrentProgressLoader {
     private final LearnerDao dao;
 

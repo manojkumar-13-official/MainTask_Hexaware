@@ -1,9 +1,9 @@
-package org.example.dao;
+package Task17_JavaThreads.LearnerService.src.main.java.org.example.dao;
 
-import org.example.Util.ConnectionFactory;
-import org.example.entity.Learner;
-import org.example.entity.LearnerProgress;
-import org.example.exception.DataAccessException;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.Util.ConnectionFactory;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.entity.Learner;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.entity.LearnerProgress;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.exception.DataAccessException;
 
 import java.sql.*;
 import java.util.ArrayList;

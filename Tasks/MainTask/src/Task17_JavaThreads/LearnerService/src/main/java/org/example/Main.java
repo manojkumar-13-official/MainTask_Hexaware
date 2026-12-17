@@ -1,8 +1,10 @@
-package org.example;
+package Task17_JavaThreads.LearnerService.src.main.java.org.example;
 
-import org.example.dao.LearnerDao;
-import org.example.entity.Learner;
-import org.example.entity.LearnerProgress;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.dao.ConcurrentProgressLoader;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.dao.LearnerDao;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.entity.Learner;
+import Task17_JavaThreads.LearnerService.src.main.java.org.example.entity.LearnerProgress;
+
 
 import java.util.ArrayList;
 import java.util.List;
