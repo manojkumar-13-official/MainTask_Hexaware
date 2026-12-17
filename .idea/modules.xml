@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/MainTask.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/MainTask.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Main_Task.iml" filepath="$PROJECT_DIR$/.idea/Main_Task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task11_Utility_Billing_Calculator/Task11_Utility_Billing_Calculator.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task11_Utility_Billing_Calculator/Task11_Utility_Billing_Calculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task12_Vehicle_Rental_System/Task12_Vehicle_Rental_System.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task12_Vehicle_Rental_System/Task12_Vehicle_Rental_System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task13_Interfaces_and_Keywords/Task13_Interfaces_and_Keywords.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task13_Interfaces_and_Keywords/Task13_Interfaces_and_Keywords.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task14_Support_Ticket_Queue/Task14_Support_Ticket_Queue.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task14_Support_Ticket_Queue/Task14_Support_Ticket_Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task15_Fee_And_Discount_Engine/Task15_Fee_And_Discount_Engine.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task15_Fee_And_Discount_Engine/Task15_Fee_And_Discount_Engine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tasks/MainTask/src/Task16_Payment_File_Ingestion/Task16_Payment_File_Ingestion.iml" filepath="$PROJECT_DIR$/Tasks/MainTask/src/Task16_Payment_File_Ingestion/Task16_Payment_File_Ingestion.iml" />
+    </modules>
+  </component>
+</project>
